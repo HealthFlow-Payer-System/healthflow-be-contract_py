@@ -1,4 +1,9 @@
-# openIMIS Backend Contract reference module
+# HealthFlow Backend Contract reference module
+
+> **HealthFlow Payer System — Egypt context**
+>
+> This repository is maintained under [HealthFlow Payer System](https://github.com/HealthFlow-Payer-System), an Egypt-focused health-insurance platform built on openIMIS foundations. Egypt-specific localization is applied at the assembly and module boundaries; consult the repository-specific configuration and deployment documentation for the capabilities enabled here.
+
 This repository holds the files of the openIMIS Backend Contract reference module.
 It is dedicated to be deployed as a module of [openimis-be_py](https://github.com/openimis/openimis-be_py).
 
@@ -94,4 +99,4 @@ Another payments are omitted in processing.
 - running rabbitmq docker image
 - running celery within "{imis_directory}/openimis-be_py/venv/bin/celery": 
 `-A openIMIS worker --loglevel=DEBUG --without-gossip --without-mingle --without-heartbeat -Ofair`
-- without this required steps you won't be able to bulk counter/approve contract 
+- without this required steps you won't be able to bulk counter/approve contract
